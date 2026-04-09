@@ -1,0 +1,168 @@
+/* Block Bomb Chevron — gaming theme with light/dark support */
+
+:root {
+  --vp-c-brand-1: #4488ff;
+  --vp-c-brand-2: #3366dd;
+  --vp-c-brand-3: #66aaff;
+  --vp-c-brand-soft: rgba(68, 136, 255, 0.14);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(135deg, #66aaff 0%, #8844ff 50%, #ff4444 100%);
+}
+
+/* Dark mode */
+.dark {
+  --vp-c-bg: #060818;
+  --vp-c-bg-soft: #0c1028;
+  --vp-c-bg-mute: #121838;
+  --vp-c-bg-alt: #080a20;
+
+  --vp-c-text-1: #e8eeff;
+  --vp-c-text-2: #8899cc;
+  --vp-c-text-3: #556699;
+
+  --vp-c-divider: #1a2244;
+  --vp-c-divider-light: #141c38;
+}
+
+/* Light mode */
+html:not(.dark) {
+  --vp-c-bg: #f4f6fc;
+  --vp-c-bg-soft: #e8ecf8;
+  --vp-c-bg-mute: #dde2f0;
+  --vp-c-bg-alt: #eef0fa;
+
+  --vp-c-text-1: #1a1e3a;
+  --vp-c-text-2: #445577;
+  --vp-c-text-3: #667799;
+
+  --vp-c-divider: #d0d8e8;
+  --vp-c-divider-light: #e0e6f2;
+}
+
+/* Buttons */
+.VPButton.brand {
+  background: linear-gradient(135deg, #4488ff, #6644ee) !important;
+  border-color: #4488ff !important;
+  font-weight: 700 !important;
+  color: #fff !important;
+}
+
+.VPButton.brand:hover {
+  background: linear-gradient(135deg, #5599ff, #7755ff) !important;
+  border-color: #5599ff !important;
+}
+
+/* Dark alt button */
+.dark .VPButton.alt {
+  background: rgba(68, 136, 255, 0.1) !important;
+  border-color: #2244aa !important;
+  color: #88bbff !important;
+}
+
+.dark .VPButton.alt:hover {
+  background: rgba(68, 136, 255, 0.2) !important;
+  border-color: #4488ff !important;
+}
+
+/* Nav bar — dark */
+.dark .VPNav {
+  background: rgba(6, 8, 24, 0.9) !important;
+  backdrop-filter: blur(16px);
+}
+
+/* Nav bar — light */
+html:not(.dark) .VPNav {
+  background: rgba(244, 246, 252, 0.9) !important;
+  backdrop-filter: blur(16px);
+}
+
+/* Feature cards — dark */
+.dark .feature-card {
+  background: #0c1028;
+  border-color: #1a2244;
+}
+
+.dark .feature-card:hover {
+  border-color: #4488ff;
+  box-shadow: 0 4px 20px rgba(68, 136, 255, 0.15);
+}
+
+.dark .feature-card h3 {
+  color: #88bbff;
+}
+
+.dark .feature-card p {
+  color: #6680aa;
+}
+
+/* Feature cards — light */
+html:not(.dark) .feature-card {
+  background: #fff;
+  border-color: #d0d8e8;
+}
+
+html:not(.dark) .feature-card:hover {
+  border-color: #4488ff;
+  box-shadow: 0 4px 20px rgba(68, 136, 255, 0.1);
+}
+
+html:not(.dark) .feature-card h3 {
+  color: #2244aa;
+}
+
+html:not(.dark) .feature-card p {
+  color: #445577;
+}
+
+/* Content pages — dark */
+.dark .vp-doc h1 { color: #88bbff; }
+.dark .vp-doc h2 { color: #6699dd; border-color: #1a2244; }
+.dark .vp-doc h3 { color: #5588cc; }
+.dark .vp-doc a { color: #4488ff; }
+.dark .vp-doc a:hover { color: #66aaff; }
+
+/* Content pages — light */
+html:not(.dark) .vp-doc h1 { color: #1a3366; }
+html:not(.dark) .vp-doc h2 { color: #2244aa; border-color: #d0d8e8; }
+html:not(.dark) .vp-doc h3 { color: #335599; }
+html:not(.dark) .vp-doc a { color: #3366cc; }
+html:not(.dark) .vp-doc a:hover { color: #4488ff; }
+
+/* Tables — dark */
+.dark .vp-doc table th {
+  background: #0c1028;
+  color: #88bbff;
+}
+
+.dark .vp-doc table td { border-color: #1a2244; }
+.dark .vp-doc table tr { background: #060818; }
+.dark .vp-doc table tr:nth-child(2n) { background: #0a0e22; }
+
+/* Tables — light */
+html:not(.dark) .vp-doc table th {
+  background: #e8ecf8;
+  color: #2244aa;
+}
+
+/* Footer — dark */
+.dark .VPFooter {
+  background: #040610 !important;
+  border-top-color: #1a2244 !important;
+}
+
+.dark .VPFooter .message,
+.dark .VPFooter .copyright {
+  color: #445577 !important;
+}
+
+/* Footer — light */
+html:not(.dark) .VPFooter {
+  background: #e8ecf8 !important;
+  border-top-color: #d0d8e8 !important;
+}
+
+html:not(.dark) .VPFooter .message,
+html:not(.dark) .VPFooter .copyright {
+  color: #667799 !important;
+}

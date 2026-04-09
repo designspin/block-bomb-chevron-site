@@ -47,4 +47,4 @@ We may update this privacy policy from time to time. Changes will be posted on t
 
 If you have any questions about this privacy policy, please contact us at:
 
-**Email:** support@designspin.co.uk
+**[Open a Support Issue](https://github.com/designspin/block-bomb-chevron-site/issues/new)**
